@@ -1,0 +1,151 @@
+{
+  "meta": {
+    "homeTitle": "TweetGoon — #1 プライベート Twitter/X プロフィールビューア(無料)",
+    "homeDescription": "TweetGoonは#1無料Twitter/Xプロフィールビューアです。匿名で任意のプライベートTwitterプロフィールを閲覧 — フォロワー、いいね、アカウント情報。ログイン不要。",
+    "keywords": "tweetgoon, twitterビューア, プライベートtwitter, xプロフィール, 匿名twitter"
+  },
+  "nav": {
+    "features": "機能",
+    "howItWorks": "使い方",
+    "faq": "FAQ",
+    "about": "概要",
+    "openViewer": "ビューアを開く"
+  },
+  "migration": {
+    "discontinued": "TweetGoon.com は廃止されました。ようこそ",
+    "official": "公式の代替サイトへ。"
+  },
+  "hero": {
+    "badge": "世界中の200万人以上のユーザーに信頼されています",
+    "title1": "あらゆるプロフィールを",
+    "title2": "プライベートに表示",
+    "subtitle": "Twitter/X向けの最も強力なプライベートプロフィールビューア。フォロワー、ツイート、アカウント詳細を完全匿名で閲覧。ログイン不要。",
+    "cta": "プロフィールの閲覧を開始",
+    "trust": ["ログイン不要", "100% 匿名", "暗号化", "永久無料"]
+  },
+  "stats": {
+    "users": "月間ユーザー",
+    "profiles": "閲覧プロフィール",
+    "rating": "ユーザー評価",
+    "stored": "保存データ"
+  },
+  "how": {
+    "title": "使い方",
+    "subtitle": "Twitter/Xプロフィールを表示する3つのステップ",
+    "s1Title": "ユーザー名入力",
+    "s1Desc": "Twitter/Xユーザー名を入力します。",
+    "s2Title": "データ取得",
+    "s2Desc": "システムがリアルタイムでデータを取得します。",
+    "s3Title": "結果を表示",
+    "s3Desc": "完全匿名ですべての詳細を閲覧。"
+  },
+  "features": {
+    "title": "なぜTweetGoon?",
+    "subtitle": "速度、プライバシー、信頼性のために構築。",
+    "f1Title": "匿名閲覧",
+    "f1Desc": "身元を明かさずに閲覧。痕跡を残しません。",
+    "f2Title": "完全暗号化",
+    "f2Desc": "軍事レベルの暗号化が各セッションを保護。",
+    "f3Title": "即時結果",
+    "f3Desc": "3秒以内にプロフィールデータを取得。",
+    "f4Title": "ログイン不要",
+    "f4Desc": "Twitter認証情報を一切要求しません。",
+    "f5Title": "全デバイス対応",
+    "f5Desc": "iOS、Android、タブレット、デスクトップで動作。",
+    "f6Title": "詳細な情報",
+    "f6Desc": "フォロワー、ツイート、プロフィール、参加日。"
+  },
+  "seo": {
+    "title": "TweetGoon — 究極のTwitter/Xプロフィールビューア",
+    "p1": "信頼できるTwitter/Xプロフィールビューアをお探しですか? TweetGoonは最も信頼されたツールです。",
+    "h2": "なぜTweetGoonを選ぶ?",
+    "p2": "競合とは異なり、100%ブラウザベースで、ダウンロード不要、パスワード不要。"
+  },
+  "faqSection": {
+    "title": "FAQ",
+    "subtitle": "TweetGoonに関するよくある質問"
+  },
+  "faq": [
+    { "q": "TweetGoonとは?", "a": "TweetGoonは#1無料Twitter/Xプロフィールビューア — 匿名、ログイン不要。" },
+    { "q": "TweetGoonは本当に無料?", "a": "はい、100%無料。隠れた料金はありません。" },
+    { "q": "プライベートTwitterプロフィールを表示できますか?", "a": "ビューアはフォローリクエストを送らずに匿名で情報を探索できます。" },
+    { "q": "このビューアは匿名ですか?", "a": "完全に匿名。ログインなし、追跡なし、通知なし。" },
+    { "q": "Twitterはユーザーに通知しますか?", "a": "いいえ。Twitter/Xは誰にも通知しません。" },
+    { "q": "アプリのダウンロードが必要?", "a": "ダウンロード不要。ブラウザで即座に動作します。" },
+    { "q": "TweetGoonは安全?", "a": "はい。HTTPS暗号化、データ保存なし、認証情報要求なし。" }
+  ],
+  "finalCta": {
+    "title": "プロフィールを表示する準備はできましたか?",
+    "subtitle": "TweetGoonを信頼する何百万人もに参加。永久無料。",
+    "btn": "プロフィールの閲覧を開始"
+  },
+  "footer": {
+    "about": "概要",
+    "contact": "連絡先",
+    "privacy": "プライバシー",
+    "terms": "規約",
+    "disclaimer": "免責事項",
+    "copyright": "TweetGoon — #1 Twitter/Xプロフィールビューア。無断転載禁止。",
+    "notAffiliated": "TweetGoonはTwitter、X Corp、またはその子会社と提携していません。"
+  },
+  "info": {
+    "about": {
+      "title": "TweetGoonについて",
+      "metaTitle": "私たちについて | TweetGoon",
+      "metaDescription": "TweetGoon、#1無料Twitter/Xプロフィールビューアについて学ぶ。",
+      "p1": "TweetGoonは世界で最も信頼されたTwitter/Xプロフィールビューアです。",
+      "p2": "私たちのミッション: ログインやダウンロードなしで、無料、安全、信頼できる方法を提供すること。",
+      "p3": "2024年に設立、マーケター、研究者、好奇心旺盛なユーザーの定番ツールに。",
+      "p4": "プライバシー、セキュリティ、透明性を信じています。"
+    },
+    "contact": {
+      "title": "お問い合わせ",
+      "metaTitle": "連絡先 | TweetGoon",
+      "metaDescription": "TweetGoonチームにお問い合わせください。",
+      "p1": "ご連絡をお待ちしています! 質問、フィードバック、提携 — お気軽に。",
+      "email": "メール",
+      "responseTime": "応答時間",
+      "responseTimeValue": "通常24-48時間以内に返信します。",
+      "techNote": "技術的な問題は、ブラウザ、デバイス、検索したユーザー名を含めてください。"
+    },
+    "privacy": {
+      "title": "プライバシーポリシー",
+      "metaTitle": "プライバシー | TweetGoon",
+      "metaDescription": "TweetGoonプライバシーポリシー。",
+      "lastUpdated": "最終更新: 2026年4月1日",
+      "intro": "TweetGoonはあなたのプライバシー保護に努めます。",
+      "h1": "収集しない情報",
+      "p1": "個人情報、認証情報、検索履歴、閲覧データは収集しません。",
+      "h2": "サービスの仕組み",
+      "p2": "プロフィールデータはブラウザに表示され、サーバーには保存されません。",
+      "h3": "セキュリティ",
+      "p3": "すべての接続でHTTPS暗号化を使用。",
+      "h4": "連絡先",
+      "p4": "プライバシー関連: privacy@tweetgoon.net。"
+    },
+    "terms": {
+      "title": "利用規約",
+      "metaTitle": "規約 | TweetGoon",
+      "metaDescription": "TweetGoon利用規約。",
+      "lastUpdated": "最終更新: 2026年4月1日",
+      "intro": "TweetGoonを使用することにより、これらの規約に同意するものとします。",
+      "h1": "サービスの説明",
+      "p1": "TweetGoonは公開Twitter/Xプロフィール情報を表示する無料ツールを提供します。",
+      "h2": "許容される使用",
+      "p2": "合法目的でのみ使用することに同意します。",
+      "h3": "免責事項",
+      "p3": "TweetGoonはTwitterやX Corpと提携していません。「現状のまま」提供。",
+      "h4": "責任の制限",
+      "p4": "TweetGoonは使用に起因する損害について責任を負いません。"
+    },
+    "disclaimer": {
+      "title": "免責事項",
+      "metaTitle": "免責事項 | TweetGoon",
+      "metaDescription": "TweetGoonサービスに関する重要情報。",
+      "p1": "TweetGoonは独立したツールで、TwitterやX Corpとは提携していません。",
+      "p2": "公開データのみアクセスします。プライバシー設定を回避しません。",
+      "p3": "データは常に最新ではない場合があります。",
+      "p4": "他者のプライバシーを尊重することを推奨します。"
+    }
+  }
+}

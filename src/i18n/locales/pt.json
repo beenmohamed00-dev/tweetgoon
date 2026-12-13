@@ -1,0 +1,151 @@
+{
+  "meta": {
+    "homeTitle": "TweetGoon — Visualizador #1 de Perfis Privados Twitter/X (Grátis)",
+    "homeDescription": "TweetGoon é o visualizador #1 grátis de perfis Twitter/X. Veja qualquer perfil privado anonimamente — seguidores, curtidas, info. Sem login.",
+    "keywords": "tweetgoon, visualizador twitter, twitter privado, perfil x, twitter anônimo"
+  },
+  "nav": {
+    "features": "Recursos",
+    "howItWorks": "Como funciona",
+    "faq": "FAQ",
+    "about": "Sobre",
+    "openViewer": "Abrir Visualizador"
+  },
+  "migration": {
+    "discontinued": "TweetGoon.com foi descontinuado. Bem-vindo ao",
+    "official": "a alternativa oficial."
+  },
+  "hero": {
+    "badge": "Confiado por mais de 2M de usuários no mundo",
+    "title1": "Veja qualquer perfil",
+    "title2": "em privado",
+    "subtitle": "O visualizador de perfis privados mais poderoso para Twitter/X. Explore seguidores, tweets e detalhes — completamente anônimo. Sem login.",
+    "cta": "Começar a Ver Perfis",
+    "trust": ["Sem Login", "100% Anônimo", "Criptografado", "Grátis para Sempre"]
+  },
+  "stats": {
+    "users": "Usuários Mensais",
+    "profiles": "Perfis Vistos",
+    "rating": "Avaliação",
+    "stored": "Dados Armazenados"
+  },
+  "how": {
+    "title": "Como Funciona",
+    "subtitle": "Três passos para ver qualquer perfil Twitter/X",
+    "s1Title": "Digite o Usuário",
+    "s1Desc": "Digite qualquer nome de usuário Twitter/X.",
+    "s2Title": "Buscamos os Dados",
+    "s2Desc": "Nosso sistema recupera dados em tempo real.",
+    "s3Title": "Ver Resultados",
+    "s3Desc": "Explore todos os detalhes anonimamente."
+  },
+  "features": {
+    "title": "Por que TweetGoon?",
+    "subtitle": "Construído para velocidade, privacidade e confiabilidade.",
+    "f1Title": "Visualização Anônima",
+    "f1Desc": "Navegue sem revelar sua identidade.",
+    "f2Title": "Totalmente Criptografado",
+    "f2Desc": "Criptografia militar protege cada sessão.",
+    "f3Title": "Resultados Instantâneos",
+    "f3Desc": "Dados em menos de 3 segundos.",
+    "f4Title": "Sem Login",
+    "f4Desc": "Nunca pedimos suas credenciais.",
+    "f5Title": "Todos os Dispositivos",
+    "f5Desc": "Funciona em iOS, Android, tablets e desktop.",
+    "f6Title": "Informações Profundas",
+    "f6Desc": "Seguidores, tweets, bio, data — tudo em uma vista."
+  },
+  "seo": {
+    "title": "TweetGoon — O Melhor Visualizador de Perfis Twitter/X",
+    "p1": "Procurando um visualizador confiável? TweetGoon é a ferramenta mais confiável da internet.",
+    "h2": "Por que Escolher TweetGoon?",
+    "p2": "Diferente dos concorrentes, é 100% baseado em navegador, sem downloads."
+  },
+  "faqSection": {
+    "title": "FAQ",
+    "subtitle": "Perguntas comuns sobre TweetGoon"
+  },
+  "faq": [
+    { "q": "O que é TweetGoon?", "a": "TweetGoon é o visualizador #1 grátis de perfis Twitter/X — anônimo, sem login." },
+    { "q": "TweetGoon é realmente grátis?", "a": "Sim, 100% grátis. Sem taxas ocultas." },
+    { "q": "Posso ver perfis privados?", "a": "Nosso visualizador permite explorar informações mantendo anonimato." },
+    { "q": "É anônimo?", "a": "Absolutamente. Sem login, sem rastreamento." },
+    { "q": "Twitter notifica usuários?", "a": "Não. Twitter/X não notifica ninguém." },
+    { "q": "Preciso baixar app?", "a": "Sem downloads. Funciona no navegador." },
+    { "q": "TweetGoon é seguro?", "a": "Sim. Criptografia HTTPS, nenhum dado armazenado." }
+  ],
+  "finalCta": {
+    "title": "Pronto para ver qualquer perfil?",
+    "subtitle": "Junte-se a milhões que confiam no TweetGoon. Grátis para sempre.",
+    "btn": "Começar a Ver Perfis"
+  },
+  "footer": {
+    "about": "Sobre",
+    "contact": "Contato",
+    "privacy": "Privacidade",
+    "terms": "Termos",
+    "disclaimer": "Aviso Legal",
+    "copyright": "TweetGoon — O Visualizador #1 de Twitter/X. Todos os direitos reservados.",
+    "notAffiliated": "TweetGoon não é afiliado ao Twitter, X Corp ou suas subsidiárias."
+  },
+  "info": {
+    "about": {
+      "title": "Sobre o TweetGoon",
+      "metaTitle": "Sobre Nós | TweetGoon",
+      "metaDescription": "Conheça o TweetGoon, o visualizador #1 grátis de perfis Twitter/X.",
+      "p1": "TweetGoon é o visualizador de perfis Twitter/X mais confiável do mundo.",
+      "p2": "Nossa missão: oferecer uma forma grátis, segura e confiável de ver informações.",
+      "p3": "Fundado em 2024, somos a ferramenta favorita.",
+      "p4": "Acreditamos em privacidade, segurança e transparência."
+    },
+    "contact": {
+      "title": "Contate-nos",
+      "metaTitle": "Contato | TweetGoon",
+      "metaDescription": "Contate a equipe TweetGoon.",
+      "p1": "Adoraríamos ouvir você! Dúvidas, feedback, parcerias — entre em contato.",
+      "email": "Email",
+      "responseTime": "Tempo de Resposta",
+      "responseTimeValue": "Respondemos em 24-48 horas.",
+      "techNote": "Para problemas técnicos, inclua navegador, dispositivo e usuário pesquisado."
+    },
+    "privacy": {
+      "title": "Política de Privacidade",
+      "metaTitle": "Privacidade | TweetGoon",
+      "metaDescription": "Política de privacidade do TweetGoon.",
+      "lastUpdated": "Última atualização: 1 de abril, 2026",
+      "intro": "TweetGoon se compromete a proteger sua privacidade.",
+      "h1": "Informações que NÃO Coletamos",
+      "p1": "Não coletamos dados pessoais, credenciais ou histórico.",
+      "h2": "Como Funciona Nosso Serviço",
+      "p2": "Dados do perfil são exibidos no navegador, não armazenados.",
+      "h3": "Segurança",
+      "p3": "Todas as conexões usam criptografia HTTPS.",
+      "h4": "Contato",
+      "p4": "Para questões de privacidade: privacy@tweetgoon.net."
+    },
+    "terms": {
+      "title": "Termos de Serviço",
+      "metaTitle": "Termos | TweetGoon",
+      "metaDescription": "Termos de serviço do TweetGoon.",
+      "lastUpdated": "Última atualização: 1 de abril, 2026",
+      "intro": "Ao usar TweetGoon, você aceita estes termos.",
+      "h1": "Descrição do Serviço",
+      "p1": "TweetGoon fornece ferramenta grátis para ver informações públicas.",
+      "h2": "Uso Aceitável",
+      "p2": "Você concorda em usar apenas para fins legais.",
+      "h3": "Aviso Legal",
+      "p3": "TweetGoon não é afiliado ao Twitter ou X Corp. Serviço \"como está\".",
+      "h4": "Limitação de Responsabilidade",
+      "p4": "TweetGoon não é responsável por danos do uso."
+    },
+    "disclaimer": {
+      "title": "Aviso Legal",
+      "metaTitle": "Aviso Legal | TweetGoon",
+      "metaDescription": "Informações importantes sobre o serviço.",
+      "p1": "TweetGoon é uma ferramenta independente, não afiliada ao Twitter ou X Corp.",
+      "p2": "Acessamos apenas dados públicos. Sem burlar configurações de privacidade.",
+      "p3": "Dados podem não estar sempre atualizados.",
+      "p4": "Encorajamos respeitar a privacidade alheia."
+    }
+  }
+}

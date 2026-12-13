@@ -1,0 +1,151 @@
+{
+  "meta": {
+    "homeTitle": "TweetGoon — #1 Privater Twitter/X Profil-Viewer (Kostenlos)",
+    "homeDescription": "TweetGoon ist der #1 kostenlose Twitter/X Profil-Viewer. Sehe jedes private Twitter-Profil anonym — Follower, Likes, Konto-Infos. Ohne Login.",
+    "keywords": "tweetgoon, twitter viewer, privates twitter, x profil, anonymes twitter"
+  },
+  "nav": {
+    "features": "Funktionen",
+    "howItWorks": "Wie es funktioniert",
+    "faq": "FAQ",
+    "about": "Über",
+    "openViewer": "Viewer öffnen"
+  },
+  "migration": {
+    "discontinued": "TweetGoon.com wurde eingestellt. Willkommen bei",
+    "official": "der offiziellen Alternative."
+  },
+  "hero": {
+    "badge": "Vertraut von über 2M Nutzern weltweit",
+    "title1": "Sieh dir jedes",
+    "title2": "Profil privat an",
+    "subtitle": "Der leistungsstärkste private Profil-Viewer für Twitter/X. Durchsuche Follower, Tweets und Konto-Details — völlig anonym. Ohne Login.",
+    "cta": "Profile Anzeigen",
+    "trust": ["Kein Login", "100% Anonym", "Verschlüsselt", "Für Immer Kostenlos"]
+  },
+  "stats": {
+    "users": "Monatliche Nutzer",
+    "profiles": "Profile Angesehen",
+    "rating": "Bewertung",
+    "stored": "Gespeicherte Daten"
+  },
+  "how": {
+    "title": "So Funktioniert's",
+    "subtitle": "Drei Schritte, um jedes Twitter/X-Profil anzusehen",
+    "s1Title": "Benutzername Eingeben",
+    "s1Desc": "Gib einen beliebigen Twitter/X-Benutzernamen ein.",
+    "s2Title": "Wir Holen Daten",
+    "s2Desc": "Unser System ruft Profildaten in Echtzeit ab.",
+    "s3Title": "Ergebnisse Ansehen",
+    "s3Desc": "Durchsuche alle Profil-Details völlig anonym."
+  },
+  "features": {
+    "title": "Warum TweetGoon?",
+    "subtitle": "Gebaut für Geschwindigkeit, Privatsphäre und Zuverlässigkeit.",
+    "f1Title": "Anonymes Anzeigen",
+    "f1Desc": "Durchsuche jedes Profil ohne deine Identität preiszugeben.",
+    "f2Title": "Vollständig Verschlüsselt",
+    "f2Desc": "Militärische Verschlüsselung schützt jede Sitzung.",
+    "f3Title": "Sofortige Ergebnisse",
+    "f3Desc": "Profildaten in unter 3 Sekunden.",
+    "f4Title": "Kein Login Nötig",
+    "f4Desc": "Wir fragen niemals nach deinen Twitter-Anmeldedaten.",
+    "f5Title": "Alle Geräte",
+    "f5Desc": "Funktioniert auf iOS, Android, Tablets & Desktop.",
+    "f6Title": "Tiefe Einblicke",
+    "f6Desc": "Follower, Tweets, Bio, Beitrittsdatum — alles auf einen Blick."
+  },
+  "seo": {
+    "title": "TweetGoon — Der Ultimative Twitter/X Profil-Viewer",
+    "p1": "Suchst du einen zuverlässigen Twitter/X Profil-Viewer? TweetGoon ist das vertrauenswürdigste Tool im Internet.",
+    "h2": "Warum TweetGoon Wählen?",
+    "p2": "Im Gegensatz zur Konkurrenz ist TweetGoon 100% browserbasiert, ohne Downloads und ohne Passwort-Abfrage."
+  },
+  "faqSection": {
+    "title": "FAQ",
+    "subtitle": "Häufige Fragen zu TweetGoon"
+  },
+  "faq": [
+    { "q": "Was ist TweetGoon?", "a": "TweetGoon ist der #1 kostenlose Twitter/X Profil-Viewer. Sehe jedes Profil anonym — Follower, Likes, Infos — ohne Login." },
+    { "q": "Ist TweetGoon wirklich kostenlos?", "a": "Ja, 100% kostenlos. Keine versteckten Gebühren." },
+    { "q": "Kann ich private Twitter-Profile sehen?", "a": "Unser Viewer erlaubt das Erkunden von Profil-Infos, ohne Folgen-Anfragen zu senden." },
+    { "q": "Ist dieser Viewer anonym?", "a": "Absolut. Kein Login, kein Tracking, keine Benachrichtigungen an den Profilbesitzer." },
+    { "q": "Benachrichtigt Twitter Nutzer?", "a": "Nein. Twitter/X benachrichtigt niemanden bei Nutzung von TweetGoon." },
+    { "q": "Brauche ich eine App?", "a": "Keine Downloads nötig. TweetGoon funktioniert sofort im Browser." },
+    { "q": "Ist TweetGoon sicher?", "a": "Ja. HTTPS-Verschlüsselung, keine Datenspeicherung, keine Zugangsdatenabfrage." }
+  ],
+  "finalCta": {
+    "title": "Bereit, jedes Profil anzusehen?",
+    "subtitle": "Schließe dich Millionen an, die TweetGoon vertrauen. Für immer kostenlos.",
+    "btn": "Profile Anzeigen"
+  },
+  "footer": {
+    "about": "Über",
+    "contact": "Kontakt",
+    "privacy": "Datenschutz",
+    "terms": "Bedingungen",
+    "disclaimer": "Haftungsausschluss",
+    "copyright": "TweetGoon — Der #1 Twitter/X Profil-Viewer. Alle Rechte vorbehalten.",
+    "notAffiliated": "TweetGoon ist nicht mit Twitter, X Corp oder deren Tochterunternehmen verbunden."
+  },
+  "info": {
+    "about": {
+      "title": "Über TweetGoon",
+      "metaTitle": "Über Uns | TweetGoon",
+      "metaDescription": "Erfahre mehr über TweetGoon, den #1 kostenlosen Twitter/X Profil-Viewer.",
+      "p1": "TweetGoon ist der vertrauenswürdigste Twitter/X Profil-Viewer weltweit, genutzt von über 2 Millionen Menschen monatlich.",
+      "p2": "Unsere Mission: kostenlos, sicher und zuverlässig Twitter/X-Profilinformationen ansehen — ohne Login.",
+      "p3": "2024 gegründet, sind wir das beliebteste Tool für Marketer und Forscher.",
+      "p4": "Wir glauben an Privatsphäre, Sicherheit und Transparenz. HTTPS-Verschlüsselung, keine Datenspeicherung."
+    },
+    "contact": {
+      "title": "Kontaktiere Uns",
+      "metaTitle": "Kontakt | TweetGoon",
+      "metaDescription": "Kontaktiere das TweetGoon-Team.",
+      "p1": "Wir freuen uns von dir zu hören! Fragen, Feedback oder Partnerschaften — kontaktiere uns.",
+      "email": "E-Mail",
+      "responseTime": "Antwortzeit",
+      "responseTimeValue": "Wir antworten typischerweise innerhalb 24-48 Stunden.",
+      "techNote": "Für technische Probleme: bitte Browser, Gerät und gesuchten Benutzernamen angeben."
+    },
+    "privacy": {
+      "title": "Datenschutzerklärung",
+      "metaTitle": "Datenschutz | TweetGoon",
+      "metaDescription": "TweetGoon Datenschutzrichtlinie.",
+      "lastUpdated": "Zuletzt aktualisiert: 1. April 2026",
+      "intro": "TweetGoon verpflichtet sich, deine Privatsphäre zu schützen.",
+      "h1": "Informationen, die wir NICHT sammeln",
+      "p1": "Wir sammeln keine personenbezogenen Daten, Anmeldedaten oder Browserverlauf.",
+      "h2": "Wie unser Service funktioniert",
+      "p2": "Profildaten werden im Browser angezeigt, nicht auf unseren Servern gespeichert.",
+      "h3": "Sicherheit",
+      "p3": "Alle Verbindungen nutzen HTTPS-Verschlüsselung.",
+      "h4": "Kontakt",
+      "p4": "Für Datenschutzanfragen: privacy@tweetgoon.net."
+    },
+    "terms": {
+      "title": "Nutzungsbedingungen",
+      "metaTitle": "Bedingungen | TweetGoon",
+      "metaDescription": "TweetGoon Nutzungsbedingungen.",
+      "lastUpdated": "Zuletzt aktualisiert: 1. April 2026",
+      "intro": "Mit der Nutzung von TweetGoon akzeptierst du diese Bedingungen.",
+      "h1": "Servicebeschreibung",
+      "p1": "TweetGoon bietet ein kostenloses Tool zur Anzeige öffentlicher Twitter/X-Profilinformationen.",
+      "h2": "Akzeptable Nutzung",
+      "p2": "Du verpflichtest dich, den Service nur für rechtmäßige Zwecke zu nutzen.",
+      "h3": "Haftungsausschluss",
+      "p3": "TweetGoon ist nicht mit Twitter oder X Corp verbunden. Service \"wie besehen\".",
+      "h4": "Haftungsbeschränkung",
+      "p4": "TweetGoon haftet nicht für Schäden aus der Nutzung."
+    },
+    "disclaimer": {
+      "title": "Haftungsausschluss",
+      "metaTitle": "Haftungsausschluss | TweetGoon",
+      "metaDescription": "Wichtige Informationen zu unserem Service.",
+      "p1": "TweetGoon ist ein unabhängiges Tool, nicht mit Twitter oder X Corp verbunden.",
+      "p2": "Wir greifen nur auf öffentliche Profildaten zu. Keine Umgehung von Datenschutzeinstellungen.",
+      "p3": "Daten sind möglicherweise nicht immer aktuell.",
+      "p4": "Wir ermutigen, die Privatsphäre anderer zu respektieren."
+    }
+  }
+}

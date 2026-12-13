@@ -1,0 +1,151 @@
+{
+  "meta": {
+    "homeTitle": "TweetGoon — Visionneuse #1 de Profils Privés Twitter/X (Gratuit)",
+    "homeDescription": "TweetGoon est la visionneuse de profils Twitter/X #1 gratuite. Voyez n'importe quel profil Twitter privé anonymement — abonnés, likes, infos. Sans connexion.",
+    "keywords": "tweetgoon, visionneuse twitter, twitter privé, profil x, twitter anonyme"
+  },
+  "nav": {
+    "features": "Fonctionnalités",
+    "howItWorks": "Comment ça marche",
+    "faq": "FAQ",
+    "about": "À propos",
+    "openViewer": "Ouvrir la Visionneuse"
+  },
+  "migration": {
+    "discontinued": "TweetGoon.com a été abandonné. Bienvenue sur",
+    "official": "l'alternative officielle."
+  },
+  "hero": {
+    "badge": "Approuvé par plus de 2M d'utilisateurs",
+    "title1": "Voyez n'importe quel profil",
+    "title2": "en privé",
+    "subtitle": "La visionneuse de profils privés la plus puissante pour Twitter/X. Parcourez abonnés, tweets et détails — totalement anonyme. Sans connexion.",
+    "cta": "Commencer à Voir des Profils",
+    "trust": ["Sans Connexion", "100% Anonyme", "Chiffré", "Gratuit pour Toujours"]
+  },
+  "stats": {
+    "users": "Utilisateurs Mensuels",
+    "profiles": "Profils Vus",
+    "rating": "Note Utilisateur",
+    "stored": "Données Stockées"
+  },
+  "how": {
+    "title": "Comment ça Marche",
+    "subtitle": "Trois étapes pour voir n'importe quel profil Twitter/X",
+    "s1Title": "Entrez le Nom",
+    "s1Desc": "Tapez n'importe quel nom d'utilisateur Twitter/X.",
+    "s2Title": "Nous Récupérons les Données",
+    "s2Desc": "Notre système récupère les données en temps réel.",
+    "s3Title": "Voir les Résultats",
+    "s3Desc": "Parcourez tous les détails du profil anonymement."
+  },
+  "features": {
+    "title": "Pourquoi TweetGoon ?",
+    "subtitle": "Conçu pour la rapidité, la confidentialité et la fiabilité.",
+    "f1Title": "Visualisation Anonyme",
+    "f1Desc": "Explorez sans révéler votre identité. Aucune trace.",
+    "f2Title": "Entièrement Chiffré",
+    "f2Desc": "Chiffrement militaire protège chaque session.",
+    "f3Title": "Résultats Instantanés",
+    "f3Desc": "Données du profil en moins de 3 secondes.",
+    "f4Title": "Sans Connexion",
+    "f4Desc": "Nous ne demandons jamais vos identifiants Twitter.",
+    "f5Title": "Tous les Appareils",
+    "f5Desc": "Fonctionne sur iOS, Android, tablettes et bureau.",
+    "f6Title": "Informations Détaillées",
+    "f6Desc": "Abonnés, tweets, bio, date d'inscription — tout en une vue."
+  },
+  "seo": {
+    "title": "TweetGoon — La Visionneuse Ultime de Profils Twitter/X",
+    "p1": "Vous cherchez une visionneuse de profils Twitter/X fiable ? TweetGoon est l'outil le plus fiable pour voir des profils sans se connecter.",
+    "h2": "Pourquoi Choisir TweetGoon ?",
+    "p2": "Contrairement aux concurrents, TweetGoon est 100% basé sur navigateur, sans téléchargement, sans mot de passe."
+  },
+  "faqSection": {
+    "title": "FAQ",
+    "subtitle": "Questions courantes sur TweetGoon"
+  },
+  "faq": [
+    { "q": "Qu'est-ce que TweetGoon ?", "a": "TweetGoon est la visionneuse #1 gratuite de profils Twitter/X. Voyez n'importe quel profil anonymement — abonnés, likes, infos — sans connexion." },
+    { "q": "TweetGoon est-il vraiment gratuit ?", "a": "Oui, 100% gratuit. Pas de frais cachés, pas d'abonnement." },
+    { "q": "Puis-je voir des profils Twitter privés ?", "a": "Notre outil vous permet d'explorer les informations sans envoyer de demande, en restant anonyme." },
+    { "q": "Cette visionneuse est-elle anonyme ?", "a": "Absolument. Pas de connexion, pas de suivi, pas d'alerte au propriétaire." },
+    { "q": "Twitter prévient-il les utilisateurs ?", "a": "Non. Twitter/X ne notifie pas les utilisateurs lors de l'utilisation de TweetGoon." },
+    { "q": "Faut-il télécharger une app ?", "a": "Non. TweetGoon fonctionne directement dans votre navigateur." },
+    { "q": "TweetGoon est-il sûr ?", "a": "Oui. Cryptage HTTPS, aucune donnée stockée, aucun identifiant demandé." }
+  ],
+  "finalCta": {
+    "title": "Prêt à voir n'importe quel profil ?",
+    "subtitle": "Rejoignez les millions qui font confiance à TweetGoon. Gratuit pour toujours.",
+    "btn": "Commencer à Voir des Profils"
+  },
+  "footer": {
+    "about": "À propos",
+    "contact": "Contact",
+    "privacy": "Confidentialité",
+    "terms": "Conditions",
+    "disclaimer": "Avertissement",
+    "copyright": "TweetGoon — La Visionneuse #1 Twitter/X. Tous droits réservés.",
+    "notAffiliated": "TweetGoon n'est pas affilié à Twitter, X Corp ou leurs filiales."
+  },
+  "info": {
+    "about": {
+      "title": "À Propos de TweetGoon",
+      "metaTitle": "À Propos | TweetGoon",
+      "metaDescription": "Découvrez TweetGoon, la visionneuse #1 gratuite de profils Twitter/X.",
+      "p1": "TweetGoon est la visionneuse de profils Twitter/X la plus fiable, utilisée par plus de 2 millions de personnes par mois.",
+      "p2": "Notre mission : offrir une façon gratuite, sûre et fiable de voir des infos Twitter/X sans connexion ni téléchargement.",
+      "p3": "Fondé en 2024, nous sommes devenus l'outil de référence pour marketeurs, chercheurs et utilisateurs curieux.",
+      "p4": "Nous croyons en la confidentialité, la sécurité et la transparence. Cryptage HTTPS, aucune donnée stockée."
+    },
+    "contact": {
+      "title": "Contactez-Nous",
+      "metaTitle": "Contact | TweetGoon",
+      "metaDescription": "Contactez l'équipe TweetGoon pour support, partenariats ou questions.",
+      "p1": "Nous serions ravis d'avoir de vos nouvelles ! Questions, retours, partenariats — n'hésitez pas.",
+      "email": "Email",
+      "responseTime": "Temps de Réponse",
+      "responseTimeValue": "Nous répondons généralement en 24-48 heures.",
+      "techNote": "Pour les problèmes techniques, précisez votre navigateur, appareil et le nom recherché."
+    },
+    "privacy": {
+      "title": "Politique de Confidentialité",
+      "metaTitle": "Confidentialité | TweetGoon",
+      "metaDescription": "Politique de confidentialité de TweetGoon.",
+      "lastUpdated": "Dernière mise à jour : 1 avril 2026",
+      "intro": "TweetGoon s'engage à protéger votre vie privée.",
+      "h1": "Informations Que Nous Ne Collectons Pas",
+      "p1": "Nous ne collectons aucune info personnelle, identifiants, historique ou données de navigation.",
+      "h2": "Comment Fonctionne Notre Service",
+      "p2": "Quand vous saisissez un nom, nous récupérons les données publiques. Rien n'est stocké.",
+      "h3": "Sécurité",
+      "p3": "Toutes les connexions utilisent HTTPS.",
+      "h4": "Contact",
+      "p4": "Pour toute question : privacy@tweetgoon.net."
+    },
+    "terms": {
+      "title": "Conditions d'Utilisation",
+      "metaTitle": "Conditions | TweetGoon",
+      "metaDescription": "Conditions d'utilisation de TweetGoon.",
+      "lastUpdated": "Dernière mise à jour : 1 avril 2026",
+      "intro": "En utilisant TweetGoon, vous acceptez ces conditions.",
+      "h1": "Description du Service",
+      "p1": "TweetGoon offre un outil gratuit pour voir des infos publiques Twitter/X.",
+      "h2": "Utilisation Acceptable",
+      "p2": "Vous acceptez d'utiliser le service uniquement à des fins légales.",
+      "h3": "Avertissement",
+      "p3": "TweetGoon n'est pas affilié à Twitter ou X Corp. Service fourni \"tel quel\".",
+      "h4": "Limitation de Responsabilité",
+      "p4": "TweetGoon n'est pas responsable des dommages liés à l'utilisation."
+    },
+    "disclaimer": {
+      "title": "Avertissement",
+      "metaTitle": "Avertissement | TweetGoon",
+      "metaDescription": "Avertissement TweetGoon.",
+      "p1": "TweetGoon est un outil indépendant, non affilié à Twitter ou X Corp.",
+      "p2": "Nous accédons uniquement aux données publiques. Aucun contournement des paramètres de confidentialité.",
+      "p3": "Les données peuvent ne pas être toujours à jour.",
+      "p4": "Nous encourageons à respecter la vie privée d'autrui."
+    }
+  }
+}

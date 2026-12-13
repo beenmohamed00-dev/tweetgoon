@@ -1,0 +1,151 @@
+{
+  "meta": {
+    "homeTitle": "TweetGoon — #1 Private Twitter/X Profile Viewer (Free)",
+    "homeDescription": "TweetGoon is the #1 free Twitter/X profile viewer. View any private Twitter profile anonymously — followers, likes, account info. No login required.",
+    "keywords": "tweetgoon, twitter viewer, private twitter, x profile viewer, anonymous twitter"
+  },
+  "nav": {
+    "features": "Features",
+    "howItWorks": "How It Works",
+    "faq": "FAQ",
+    "about": "About",
+    "openViewer": "Open Viewer"
+  },
+  "migration": {
+    "discontinued": "TweetGoon.com has been discontinued. Welcome to",
+    "official": "the official alternative."
+  },
+  "hero": {
+    "badge": "Trusted by 2M+ users worldwide",
+    "title1": "View any",
+    "title2": "profile privately",
+    "subtitle": "The most powerful private profile viewer for Twitter/X. Browse followers, tweets, and account details — completely anonymous. No login required.",
+    "cta": "Start Viewing Profiles",
+    "trust": ["No Login Required", "100% Anonymous", "Encrypted", "Free Forever"]
+  },
+  "stats": {
+    "users": "Monthly Users",
+    "profiles": "Profiles Viewed",
+    "rating": "User Rating",
+    "stored": "Data Stored"
+  },
+  "how": {
+    "title": "How It Works",
+    "subtitle": "Three steps to view any Twitter/X profile",
+    "s1Title": "Enter Username",
+    "s1Desc": "Type any Twitter/X username into the viewer.",
+    "s2Title": "We Fetch Data",
+    "s2Desc": "Our system retrieves profile data securely in real-time.",
+    "s3Title": "View Results",
+    "s3Desc": "Browse all profile details completely anonymously."
+  },
+  "features": {
+    "title": "Why TweetGoon?",
+    "subtitle": "Built for speed, privacy, and reliability. The only Twitter/X viewer you'll ever need.",
+    "f1Title": "Anonymous Viewing",
+    "f1Desc": "Browse any profile without revealing your identity. Zero trace left behind.",
+    "f2Title": "Fully Encrypted",
+    "f2Desc": "Military-grade encryption protects every session. Your privacy is absolute.",
+    "f3Title": "Instant Results",
+    "f3Desc": "Get profile data in under 3 seconds. No queues or waiting.",
+    "f4Title": "No Login Required",
+    "f4Desc": "We never ask for your Twitter credentials. Ever.",
+    "f5Title": "All Devices",
+    "f5Desc": "Works flawlessly on iOS, Android, tablets & desktop.",
+    "f6Title": "Deep Insights",
+    "f6Desc": "Followers, tweets, bio, join date — all in one view."
+  },
+  "seo": {
+    "title": "TweetGoon — The Ultimate Twitter/X Profile Viewer",
+    "p1": "Looking for a reliable Twitter/X profile viewer? TweetGoon is the most trusted tool on the internet for viewing Twitter profiles without logging in or sending follow requests.",
+    "h2": "Why Choose TweetGoon?",
+    "p2": "Unlike competitors that show fake results or require downloads, TweetGoon is 100% browser-based, requires zero downloads, and never asks for your Twitter password."
+  },
+  "faqSection": {
+    "title": "FAQ",
+    "subtitle": "Common questions about TweetGoon"
+  },
+  "faq": [
+    { "q": "What is TweetGoon?", "a": "TweetGoon is the #1 free Twitter/X profile viewer. View any Twitter/X profile anonymously — including follower counts, likes, and account info — without login or downloads." },
+    { "q": "Is TweetGoon really free?", "a": "Yes, TweetGoon is 100% free. No hidden fees, no subscriptions, no credit card required." },
+    { "q": "Can I view private Twitter profiles?", "a": "Our Twitter profile viewer allows you to explore profile information without sending follow requests, while staying completely anonymous." },
+    { "q": "Is this Twitter profile viewer anonymous?", "a": "Absolutely. No login, no tracking, no alerts sent to the profile owner." },
+    { "q": "Does Twitter notify users when I use TweetGoon?", "a": "No. Twitter/X does not notify users when someone uses TweetGoon or any external profile viewer." },
+    { "q": "Do I need to download an app?", "a": "No downloads required. TweetGoon works instantly in your browser on all devices." },
+    { "q": "Is TweetGoon safe to use?", "a": "Yes. TweetGoon uses HTTPS encryption, never asks for credentials, and stores no personal data." }
+  ],
+  "finalCta": {
+    "title": "Ready to view any profile?",
+    "subtitle": "Join millions who trust TweetGoon for anonymous, secure Twitter/X profile browsing. Free forever.",
+    "btn": "Start Viewing Profiles"
+  },
+  "footer": {
+    "about": "About",
+    "contact": "Contact",
+    "privacy": "Privacy",
+    "terms": "Terms",
+    "disclaimer": "Disclaimer",
+    "copyright": "TweetGoon — The #1 Twitter/X Profile Viewer. All Rights Reserved.",
+    "notAffiliated": "TweetGoon is not affiliated with Twitter, X Corp, or any of their subsidiaries."
+  },
+  "info": {
+    "about": {
+      "title": "About TweetGoon",
+      "metaTitle": "About Us | TweetGoon",
+      "metaDescription": "Learn about TweetGoon, the #1 free Twitter/X profile viewer trusted by 2M+ monthly users.",
+      "p1": "TweetGoon is the world's most trusted Twitter/X profile viewer, used by over 2 million people every month to view Twitter profiles anonymously.",
+      "p2": "Our mission is simple: provide a free, safe, and reliable way to view Twitter/X profile information without requiring login, downloads, or personal information.",
+      "p3": "Founded in 2024, we've grown to become the go-to tool for marketers, researchers, and curious users who need quick access to Twitter/X profile statistics.",
+      "p4": "We believe in privacy, security, and transparency. Our tool uses HTTPS encryption, stores no user data, and never asks for Twitter credentials."
+    },
+    "contact": {
+      "title": "Contact Us",
+      "metaTitle": "Contact | TweetGoon",
+      "metaDescription": "Get in touch with the TweetGoon team. Contact us for support, partnerships, or general inquiries.",
+      "p1": "We'd love to hear from you! Whether you have questions, feedback, or partnership inquiries, don't hesitate to reach out.",
+      "email": "Email",
+      "responseTime": "Response Time",
+      "responseTimeValue": "We typically respond within 24-48 hours.",
+      "techNote": "For technical issues, please include details about your browser, device, and the username you were trying to look up."
+    },
+    "privacy": {
+      "title": "Privacy Policy",
+      "metaTitle": "Privacy Policy | TweetGoon",
+      "metaDescription": "TweetGoon privacy policy. Learn how we protect your data and privacy.",
+      "lastUpdated": "Last Updated: April 1, 2026",
+      "intro": "TweetGoon is committed to protecting your privacy. This policy explains how we handle information when you use our service.",
+      "h1": "Information We Don't Collect",
+      "p1": "We do not collect personal information, Twitter credentials, search history, or browsing data. We do not use tracking cookies or share data with third parties.",
+      "h2": "How Our Service Works",
+      "p2": "When you enter a Twitter/X username, our tool fetches publicly available profile data. This data is displayed in your browser and is not stored on our servers.",
+      "h3": "Security",
+      "p3": "All connections to TweetGoon use HTTPS encryption to ensure data is secure.",
+      "h4": "Contact",
+      "p4": "For privacy-related inquiries, contact us at privacy@tweetgoon.net."
+    },
+    "terms": {
+      "title": "Terms of Service",
+      "metaTitle": "Terms of Service | TweetGoon",
+      "metaDescription": "TweetGoon terms of service. Read our terms and conditions of use.",
+      "lastUpdated": "Last Updated: April 1, 2026",
+      "intro": "By using TweetGoon, you agree to these terms. Please read them carefully.",
+      "h1": "Service Description",
+      "p1": "TweetGoon provides a free tool to view publicly available Twitter/X profile information. We do not guarantee accuracy or completeness.",
+      "h2": "Acceptable Use",
+      "p2": "You agree to use our service for lawful purposes only. You may not use it to harass, stalk, or harm others.",
+      "h3": "Disclaimer",
+      "p3": "TweetGoon is not affiliated with Twitter, X Corp, or any of their subsidiaries. We provide our service \"as is\" without warranties.",
+      "h4": "Limitation of Liability",
+      "p4": "TweetGoon shall not be liable for any damages arising from the use of our service."
+    },
+    "disclaimer": {
+      "title": "Disclaimer",
+      "metaTitle": "Disclaimer | TweetGoon",
+      "metaDescription": "TweetGoon disclaimer. Important information about our service and its limitations.",
+      "p1": "TweetGoon is an independent tool and is not affiliated with, endorsed by, or connected to Twitter, X Corp, or any of their subsidiaries.",
+      "p2": "Our tool accesses publicly available profile data only. We do not bypass Twitter's privacy settings, access private content, or hack any accounts.",
+      "p3": "The data displayed may not always be accurate or up-to-date. Use the information at your own discretion.",
+      "p4": "We encourage all users to respect others' privacy and use our tool responsibly and ethically."
+    }
+  }
+}

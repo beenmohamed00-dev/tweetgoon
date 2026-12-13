@@ -1,0 +1,102 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9" xmlns:xhtml="http://www.w3.org/1999/xhtml">
+  <!-- HOME -->
+  <url>
+    <loc>https://tweetgoon.net/</loc>
+    <lastmod>2026-04-16</lastmod>
+    <changefreq>daily</changefreq>
+    <priority>1.0</priority>
+    <xhtml:link rel="alternate" hreflang="en" href="https://tweetgoon.net/"/>
+    <xhtml:link rel="alternate" hreflang="es" href="https://tweetgoon.net/es"/>
+    <xhtml:link rel="alternate" hreflang="fr" href="https://tweetgoon.net/fr"/>
+    <xhtml:link rel="alternate" hreflang="de" href="https://tweetgoon.net/de"/>
+    <xhtml:link rel="alternate" hreflang="it" href="https://tweetgoon.net/it"/>
+    <xhtml:link rel="alternate" hreflang="pt" href="https://tweetgoon.net/pt"/>
+    <xhtml:link rel="alternate" hreflang="tr" href="https://tweetgoon.net/tr"/>
+    <xhtml:link rel="alternate" hreflang="ar" href="https://tweetgoon.net/ar"/>
+    <xhtml:link rel="alternate" hreflang="ja" href="https://tweetgoon.net/ja"/>
+    <xhtml:link rel="alternate" hreflang="ko" href="https://tweetgoon.net/ko"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://tweetgoon.net/"/>
+  </url>
+  <url><loc>https://tweetgoon.net/es</loc><lastmod>2026-04-16</lastmod><changefreq>daily</changefreq><priority>0.9</priority></url>
+  <url><loc>https://tweetgoon.net/fr</loc><lastmod>2026-04-16</lastmod><changefreq>daily</changefreq><priority>0.9</priority></url>
+  <url><loc>https://tweetgoon.net/de</loc><lastmod>2026-04-16</lastmod><changefreq>daily</changefreq><priority>0.9</priority></url>
+  <url><loc>https://tweetgoon.net/it</loc><lastmod>2026-04-16</lastmod><changefreq>daily</changefreq><priority>0.9</priority></url>
+  <url><loc>https://tweetgoon.net/pt</loc><lastmod>2026-04-16</lastmod><changefreq>daily</changefreq><priority>0.9</priority></url>
+  <url><loc>https://tweetgoon.net/tr</loc><lastmod>2026-04-16</lastmod><changefreq>daily</changefreq><priority>0.9</priority></url>
+  <url><loc>https://tweetgoon.net/ar</loc><lastmod>2026-04-16</lastmod><changefreq>daily</changefreq><priority>0.9</priority></url>
+  <url><loc>https://tweetgoon.net/ja</loc><lastmod>2026-04-16</lastmod><changefreq>daily</changefreq><priority>0.9</priority></url>
+  <url><loc>https://tweetgoon.net/ko</loc><lastmod>2026-04-16</lastmod><changefreq>daily</changefreq><priority>0.9</priority></url>
+
+  <!-- VIEWER -->
+  <url><loc>https://tweetgoon.net/viewer</loc><lastmod>2026-04-16</lastmod><changefreq>daily</changefreq><priority>0.9</priority></url>
+  <url><loc>https://tweetgoon.net/es/viewer</loc><lastmod>2026-04-16</lastmod><changefreq>daily</changefreq><priority>0.8</priority></url>
+  <url><loc>https://tweetgoon.net/fr/viewer</loc><lastmod>2026-04-16</lastmod><changefreq>daily</changefreq><priority>0.8</priority></url>
+  <url><loc>https://tweetgoon.net/de/viewer</loc><lastmod>2026-04-16</lastmod><changefreq>daily</changefreq><priority>0.8</priority></url>
+  <url><loc>https://tweetgoon.net/it/viewer</loc><lastmod>2026-04-16</lastmod><changefreq>daily</changefreq><priority>0.8</priority></url>
+  <url><loc>https://tweetgoon.net/pt/viewer</loc><lastmod>2026-04-16</lastmod><changefreq>daily</changefreq><priority>0.8</priority></url>
+  <url><loc>https://tweetgoon.net/tr/viewer</loc><lastmod>2026-04-16</lastmod><changefreq>daily</changefreq><priority>0.8</priority></url>
+  <url><loc>https://tweetgoon.net/ar/viewer</loc><lastmod>2026-04-16</lastmod><changefreq>daily</changefreq><priority>0.8</priority></url>
+  <url><loc>https://tweetgoon.net/ja/viewer</loc><lastmod>2026-04-16</lastmod><changefreq>daily</changefreq><priority>0.8</priority></url>
+  <url><loc>https://tweetgoon.net/ko/viewer</loc><lastmod>2026-04-16</lastmod><changefreq>daily</changefreq><priority>0.8</priority></url>
+
+  <!-- ABOUT -->
+  <url><loc>https://tweetgoon.net/about</loc><lastmod>2026-04-16</lastmod><changefreq>monthly</changefreq><priority>0.6</priority></url>
+  <url><loc>https://tweetgoon.net/es/about</loc><lastmod>2026-04-16</lastmod><changefreq>monthly</changefreq><priority>0.5</priority></url>
+  <url><loc>https://tweetgoon.net/fr/about</loc><lastmod>2026-04-16</lastmod><changefreq>monthly</changefreq><priority>0.5</priority></url>
+  <url><loc>https://tweetgoon.net/de/about</loc><lastmod>2026-04-16</lastmod><changefreq>monthly</changefreq><priority>0.5</priority></url>
+  <url><loc>https://tweetgoon.net/it/about</loc><lastmod>2026-04-16</lastmod><changefreq>monthly</changefreq><priority>0.5</priority></url>
+  <url><loc>https://tweetgoon.net/pt/about</loc><lastmod>2026-04-16</lastmod><changefreq>monthly</changefreq><priority>0.5</priority></url>
+  <url><loc>https://tweetgoon.net/tr/about</loc><lastmod>2026-04-16</lastmod><changefreq>monthly</changefreq><priority>0.5</priority></url>
+  <url><loc>https://tweetgoon.net/ar/about</loc><lastmod>2026-04-16</lastmod><changefreq>monthly</changefreq><priority>0.5</priority></url>
+  <url><loc>https://tweetgoon.net/ja/about</loc><lastmod>2026-04-16</lastmod><changefreq>monthly</changefreq><priority>0.5</priority></url>
+  <url><loc>https://tweetgoon.net/ko/about</loc><lastmod>2026-04-16</lastmod><changefreq>monthly</changefreq><priority>0.5</priority></url>
+
+  <!-- CONTACT -->
+  <url><loc>https://tweetgoon.net/contact</loc><lastmod>2026-04-16</lastmod><changefreq>monthly</changefreq><priority>0.5</priority></url>
+  <url><loc>https://tweetgoon.net/es/contact</loc><lastmod>2026-04-16</lastmod><changefreq>monthly</changefreq><priority>0.4</priority></url>
+  <url><loc>https://tweetgoon.net/fr/contact</loc><lastmod>2026-04-16</lastmod><changefreq>monthly</changefreq><priority>0.4</priority></url>
+  <url><loc>https://tweetgoon.net/de/contact</loc><lastmod>2026-04-16</lastmod><changefreq>monthly</changefreq><priority>0.4</priority></url>
+  <url><loc>https://tweetgoon.net/it/contact</loc><lastmod>2026-04-16</lastmod><changefreq>monthly</changefreq><priority>0.4</priority></url>
+  <url><loc>https://tweetgoon.net/pt/contact</loc><lastmod>2026-04-16</lastmod><changefreq>monthly</changefreq><priority>0.4</priority></url>
+  <url><loc>https://tweetgoon.net/tr/contact</loc><lastmod>2026-04-16</lastmod><changefreq>monthly</changefreq><priority>0.4</priority></url>
+  <url><loc>https://tweetgoon.net/ar/contact</loc><lastmod>2026-04-16</lastmod><changefreq>monthly</changefreq><priority>0.4</priority></url>
+  <url><loc>https://tweetgoon.net/ja/contact</loc><lastmod>2026-04-16</lastmod><changefreq>monthly</changefreq><priority>0.4</priority></url>
+  <url><loc>https://tweetgoon.net/ko/contact</loc><lastmod>2026-04-16</lastmod><changefreq>monthly</changefreq><priority>0.4</priority></url>
+
+  <!-- PRIVACY -->
+  <url><loc>https://tweetgoon.net/privacy</loc><lastmod>2026-04-16</lastmod><changefreq>yearly</changefreq><priority>0.3</priority></url>
+  <url><loc>https://tweetgoon.net/es/privacy</loc><lastmod>2026-04-16</lastmod><changefreq>yearly</changefreq><priority>0.3</priority></url>
+  <url><loc>https://tweetgoon.net/fr/privacy</loc><lastmod>2026-04-16</lastmod><changefreq>yearly</changefreq><priority>0.3</priority></url>
+  <url><loc>https://tweetgoon.net/de/privacy</loc><lastmod>2026-04-16</lastmod><changefreq>yearly</changefreq><priority>0.3</priority></url>
+  <url><loc>https://tweetgoon.net/it/privacy</loc><lastmod>2026-04-16</lastmod><changefreq>yearly</changefreq><priority>0.3</priority></url>
+  <url><loc>https://tweetgoon.net/pt/privacy</loc><lastmod>2026-04-16</lastmod><changefreq>yearly</changefreq><priority>0.3</priority></url>
+  <url><loc>https://tweetgoon.net/tr/privacy</loc><lastmod>2026-04-16</lastmod><changefreq>yearly</changefreq><priority>0.3</priority></url>
+  <url><loc>https://tweetgoon.net/ar/privacy</loc><lastmod>2026-04-16</lastmod><changefreq>yearly</changefreq><priority>0.3</priority></url>
+  <url><loc>https://tweetgoon.net/ja/privacy</loc><lastmod>2026-04-16</lastmod><changefreq>yearly</changefreq><priority>0.3</priority></url>
+  <url><loc>https://tweetgoon.net/ko/privacy</loc><lastmod>2026-04-16</lastmod><changefreq>yearly</changefreq><priority>0.3</priority></url>
+
+  <!-- TERMS -->
+  <url><loc>https://tweetgoon.net/terms</loc><lastmod>2026-04-16</lastmod><changefreq>yearly</changefreq><priority>0.3</priority></url>
+  <url><loc>https://tweetgoon.net/es/terms</loc><lastmod>2026-04-16</lastmod><changefreq>yearly</changefreq><priority>0.3</priority></url>
+  <url><loc>https://tweetgoon.net/fr/terms</loc><lastmod>2026-04-16</lastmod><changefreq>yearly</changefreq><priority>0.3</priority></url>
+  <url><loc>https://tweetgoon.net/de/terms</loc><lastmod>2026-04-16</lastmod><changefreq>yearly</changefreq><priority>0.3</priority></url>
+  <url><loc>https://tweetgoon.net/it/terms</loc><lastmod>2026-04-16</lastmod><changefreq>yearly</changefreq><priority>0.3</priority></url>
+  <url><loc>https://tweetgoon.net/pt/terms</loc><lastmod>2026-04-16</lastmod><changefreq>yearly</changefreq><priority>0.3</priority></url>
+  <url><loc>https://tweetgoon.net/tr/terms</loc><lastmod>2026-04-16</lastmod><changefreq>yearly</changefreq><priority>0.3</priority></url>
+  <url><loc>https://tweetgoon.net/ar/terms</loc><lastmod>2026-04-16</lastmod><changefreq>yearly</changefreq><priority>0.3</priority></url>
+  <url><loc>https://tweetgoon.net/ja/terms</loc><lastmod>2026-04-16</lastmod><changefreq>yearly</changefreq><priority>0.3</priority></url>
+  <url><loc>https://tweetgoon.net/ko/terms</loc><lastmod>2026-04-16</lastmod><changefreq>yearly</changefreq><priority>0.3</priority></url>
+
+  <!-- DISCLAIMER -->
+  <url><loc>https://tweetgoon.net/disclaimer</loc><lastmod>2026-04-16</lastmod><changefreq>yearly</changefreq><priority>0.3</priority></url>
+  <url><loc>https://tweetgoon.net/es/disclaimer</loc><lastmod>2026-04-16</lastmod><changefreq>yearly</changefreq><priority>0.3</priority></url>
+  <url><loc>https://tweetgoon.net/fr/disclaimer</loc><lastmod>2026-04-16</lastmod><changefreq>yearly</changefreq><priority>0.3</priority></url>
+  <url><loc>https://tweetgoon.net/de/disclaimer</loc><lastmod>2026-04-16</lastmod><changefreq>yearly</changefreq><priority>0.3</priority></url>
+  <url><loc>https://tweetgoon.net/it/disclaimer</loc><lastmod>2026-04-16</lastmod><changefreq>yearly</changefreq><priority>0.3</priority></url>
+  <url><loc>https://tweetgoon.net/pt/disclaimer</loc><lastmod>2026-04-16</lastmod><changefreq>yearly</changefreq><priority>0.3</priority></url>
+  <url><loc>https://tweetgoon.net/tr/disclaimer</loc><lastmod>2026-04-16</lastmod><changefreq>yearly</changefreq><priority>0.3</priority></url>
+  <url><loc>https://tweetgoon.net/ar/disclaimer</loc><lastmod>2026-04-16</lastmod><changefreq>yearly</changefreq><priority>0.3</priority></url>
+  <url><loc>https://tweetgoon.net/ja/disclaimer</loc><lastmod>2026-04-16</lastmod><changefreq>yearly</changefreq><priority>0.3</priority></url>
+  <url><loc>https://tweetgoon.net/ko/disclaimer</loc><lastmod>2026-04-16</lastmod><changefreq>yearly</changefreq><priority>0.3</priority></url>
+</urlset>

@@ -1,0 +1,151 @@
+{
+  "meta": {
+    "homeTitle": "TweetGoon — #1 Özel Twitter/X Profil Görüntüleyici (Ücretsiz)",
+    "homeDescription": "TweetGoon, #1 ücretsiz Twitter/X profil görüntüleyicidir. Herhangi bir özel Twitter profilini anonim olarak görüntüleyin — takipçiler, beğeniler, hesap bilgisi. Giriş gerekmez.",
+    "keywords": "tweetgoon, twitter görüntüleyici, özel twitter, x profil, anonim twitter"
+  },
+  "nav": {
+    "features": "Özellikler",
+    "howItWorks": "Nasıl Çalışır",
+    "faq": "SSS",
+    "about": "Hakkında",
+    "openViewer": "Görüntüleyiciyi Aç"
+  },
+  "migration": {
+    "discontinued": "TweetGoon.com kapatıldı. Hoş geldiniz",
+    "official": "resmi alternatif."
+  },
+  "hero": {
+    "badge": "Dünya çapında 2M+ kullanıcı tarafından güveniliyor",
+    "title1": "Herhangi bir profili",
+    "title2": "özel olarak görün",
+    "subtitle": "Twitter/X için en güçlü özel profil görüntüleyici. Takipçileri, tweetleri ve hesap detaylarını tamamen anonim olarak inceleyin. Giriş gerekmez.",
+    "cta": "Profilleri Görüntülemeye Başla",
+    "trust": ["Giriş Gerekmez", "100% Anonim", "Şifrelenmiş", "Sonsuza Kadar Ücretsiz"]
+  },
+  "stats": {
+    "users": "Aylık Kullanıcılar",
+    "profiles": "Görüntülenen Profiller",
+    "rating": "Kullanıcı Puanı",
+    "stored": "Saklanan Veri"
+  },
+  "how": {
+    "title": "Nasıl Çalışır",
+    "subtitle": "Herhangi bir Twitter/X profilini görüntülemek için üç adım",
+    "s1Title": "Kullanıcı Adı Girin",
+    "s1Desc": "Herhangi bir Twitter/X kullanıcı adını yazın.",
+    "s2Title": "Verileri Çekiyoruz",
+    "s2Desc": "Sistemimiz profil verilerini gerçek zamanlı çeker.",
+    "s3Title": "Sonuçları Görüntüle",
+    "s3Desc": "Tüm profil detaylarını anonim olarak inceleyin."
+  },
+  "features": {
+    "title": "Neden TweetGoon?",
+    "subtitle": "Hız, gizlilik ve güvenilirlik için tasarlandı.",
+    "f1Title": "Anonim Görüntüleme",
+    "f1Desc": "Kimliğinizi açıklamadan göz atın.",
+    "f2Title": "Tamamen Şifreli",
+    "f2Desc": "Askeri seviye şifreleme her oturumu korur.",
+    "f3Title": "Anında Sonuç",
+    "f3Desc": "3 saniyeden kısa sürede profil verisi.",
+    "f4Title": "Giriş Gerekmez",
+    "f4Desc": "Twitter bilgilerinizi asla istemeyiz.",
+    "f5Title": "Tüm Cihazlar",
+    "f5Desc": "iOS, Android, tablet ve masaüstünde sorunsuz çalışır.",
+    "f6Title": "Derin İçgörüler",
+    "f6Desc": "Takipçiler, tweetler, biyografi, katılım tarihi."
+  },
+  "seo": {
+    "title": "TweetGoon — Nihai Twitter/X Profil Görüntüleyici",
+    "p1": "Güvenilir bir Twitter/X profil görüntüleyici mi arıyorsunuz? TweetGoon en güvenilir araçtır.",
+    "h2": "Neden TweetGoon?",
+    "p2": "Rakiplerin aksine, %100 tarayıcı tabanlıdır, indirme gerektirmez ve şifre istemez."
+  },
+  "faqSection": {
+    "title": "SSS",
+    "subtitle": "TweetGoon hakkında sık sorulanlar"
+  },
+  "faq": [
+    { "q": "TweetGoon nedir?", "a": "TweetGoon #1 ücretsiz Twitter/X profil görüntüleyicisidir — anonim, girişsiz." },
+    { "q": "TweetGoon gerçekten ücretsiz mi?", "a": "Evet, %100 ücretsiz. Gizli ücret yok." },
+    { "q": "Özel Twitter profillerini görebilir miyim?", "a": "Görüntüleyicimiz, takip isteği göndermeden bilgileri keşfetmenizi sağlar." },
+    { "q": "Bu görüntüleyici anonim mi?", "a": "Kesinlikle. Giriş yok, takip yok, profil sahibine bildirim yok." },
+    { "q": "Twitter kullanıcıları bilgilendirir mi?", "a": "Hayır. Twitter/X kimseyi bilgilendirmez." },
+    { "q": "Uygulama indirmem gerekir mi?", "a": "İndirme gerekmez. Tarayıcıda anında çalışır." },
+    { "q": "TweetGoon güvenli mi?", "a": "Evet. HTTPS şifreleme, veri saklamaz, kimlik bilgisi istemez." }
+  ],
+  "finalCta": {
+    "title": "Herhangi bir profili görmeye hazır mısınız?",
+    "subtitle": "TweetGoon'a güvenen milyonlara katılın. Sonsuza kadar ücretsiz.",
+    "btn": "Profilleri Görüntülemeye Başla"
+  },
+  "footer": {
+    "about": "Hakkında",
+    "contact": "İletişim",
+    "privacy": "Gizlilik",
+    "terms": "Şartlar",
+    "disclaimer": "Yasal Uyarı",
+    "copyright": "TweetGoon — #1 Twitter/X Profil Görüntüleyici. Tüm hakları saklıdır.",
+    "notAffiliated": "TweetGoon, Twitter, X Corp veya bağlı kuruluşlarıyla ilişkili değildir."
+  },
+  "info": {
+    "about": {
+      "title": "TweetGoon Hakkında",
+      "metaTitle": "Hakkımızda | TweetGoon",
+      "metaDescription": "TweetGoon, #1 ücretsiz Twitter/X profil görüntüleyici hakkında bilgi edinin.",
+      "p1": "TweetGoon, dünyanın en güvenilir Twitter/X profil görüntüleyicisidir.",
+      "p2": "Misyonumuz: girişsiz, ücretsiz ve güvenilir bir şekilde profil bilgisi sunmak.",
+      "p3": "2024'te kuruldu, pazarlamacılar ve araştırmacılar için tercih edilen araç haline geldi.",
+      "p4": "Gizlilik, güvenlik ve şeffaflığa inanıyoruz."
+    },
+    "contact": {
+      "title": "Bize Ulaşın",
+      "metaTitle": "İletişim | TweetGoon",
+      "metaDescription": "TweetGoon ekibiyle iletişime geçin.",
+      "p1": "Sizden haber almayı çok isteriz! Sorular, geri bildirimler, ortaklıklar — bize yazın.",
+      "email": "E-posta",
+      "responseTime": "Yanıt Süresi",
+      "responseTimeValue": "Genellikle 24-48 saat içinde yanıtlıyoruz.",
+      "techNote": "Teknik sorunlar için tarayıcı, cihaz ve aranan kullanıcı adını ekleyin."
+    },
+    "privacy": {
+      "title": "Gizlilik Politikası",
+      "metaTitle": "Gizlilik | TweetGoon",
+      "metaDescription": "TweetGoon gizlilik politikası.",
+      "lastUpdated": "Son güncelleme: 1 Nisan 2026",
+      "intro": "TweetGoon gizliliğinizi korumayı taahhüt eder.",
+      "h1": "Toplamadığımız Bilgiler",
+      "p1": "Kişisel bilgi, kimlik bilgisi veya tarama geçmişi toplamayız.",
+      "h2": "Hizmetimiz Nasıl Çalışır",
+      "p2": "Profil verileri tarayıcınızda gösterilir, sunucularımızda saklanmaz.",
+      "h3": "Güvenlik",
+      "p3": "Tüm bağlantılar HTTPS şifreleme kullanır.",
+      "h4": "İletişim",
+      "p4": "Gizlilik soruları için: privacy@tweetgoon.net."
+    },
+    "terms": {
+      "title": "Hizmet Şartları",
+      "metaTitle": "Şartlar | TweetGoon",
+      "metaDescription": "TweetGoon hizmet şartları.",
+      "lastUpdated": "Son güncelleme: 1 Nisan 2026",
+      "intro": "TweetGoon'u kullanarak bu şartları kabul edersiniz.",
+      "h1": "Hizmet Açıklaması",
+      "p1": "TweetGoon, herkese açık Twitter/X profil bilgilerini görüntülemek için ücretsiz bir araç sağlar.",
+      "h2": "Kabul Edilebilir Kullanım",
+      "p2": "Hizmeti yalnızca yasal amaçlarla kullanmayı kabul edersiniz.",
+      "h3": "Yasal Uyarı",
+      "p3": "TweetGoon, Twitter veya X Corp ile bağlantılı değildir. \"Olduğu gibi\" sunulur.",
+      "h4": "Sorumluluk Sınırlaması",
+      "p4": "TweetGoon, kullanımdan kaynaklı zararlardan sorumlu değildir."
+    },
+    "disclaimer": {
+      "title": "Yasal Uyarı",
+      "metaTitle": "Yasal Uyarı | TweetGoon",
+      "metaDescription": "TweetGoon yasal uyarı.",
+      "p1": "TweetGoon bağımsız bir araçtır, Twitter veya X Corp ile bağlantılı değildir.",
+      "p2": "Yalnızca herkese açık verilere erişiriz. Gizlilik ayarlarını atlamayız.",
+      "p3": "Veriler her zaman güncel olmayabilir.",
+      "p4": "Başkalarının gizliliğine saygı gösterin."
+    }
+  }
+}
